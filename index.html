@@ -1,0 +1,91 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>index</title>
+  <style>
+body {
+  margin: 0;
+  background-image: url(loginbg.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* MAIN BOX */
+div {
+  width: 90%;
+  max-width: 500px;
+  padding: 40px;
+  background-color: rgba(0, 0, 0, 0.5);
+  box-shadow: 6px 7px 8px black;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* BUTTON */
+button {
+  font-weight: 100;
+  cursor: pointer;
+  padding: 10px 25px;
+  border-radius: 50px;
+  background-color: rgba(7, 7, 7, 0.7);
+  border: none;
+}
+
+/* LINK */
+a {
+  text-decoration: none;
+  color: white;
+  font-weight: 100;
+}
+
+/* HEADING */
+h1 {
+  font-weight: 100;
+  text-align: center;
+  color: greenyellow;
+}
+
+/* HEADER (logo area) */
+header {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 60px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+/* MOBILE OPTIMIZATION */
+@media (max-width: 480px) {
+  div {
+    padding: 25px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+  }
+}
+  </style>
+</head>
+<body>
+  <header><img src="abe logo.png" alt=""></header>
+  <div>
+  <h1>THE DEPARTMENT OF AGRICULTURAL ENGINEERING</h1><br><br>
+  <center> <button><a href="check.php" id="check">CHECK RESULT</a></button><br><br>
+           <button><a href="upload.php" id="upload">UPLOAD RESULT</a></button></center>
+         
+</div>
+</body>
+</html>
+
